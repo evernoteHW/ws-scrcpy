@@ -1,0 +1,4 @@
+# Local run config — avoid 7100 Agent / 7200 STF / 8173 frontend / old 8000
+server:
+  - secure: false
+    port: 8100
